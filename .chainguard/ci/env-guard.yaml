@@ -1,0 +1,10 @@
+# Add advisory: true under canaries for a warning-only rollout.
+version: 1
+environment:
+  packages: [git, nodejs-22]
+checks:
+  canaries:
+    description: Verify Git ignores private env files beside tracked templates.
+    trigger: [presubmit]
+    timeout: 2m
+    cmd: node .chainguard/env-guard.mjs
