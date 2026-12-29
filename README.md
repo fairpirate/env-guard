@@ -1,5 +1,7 @@
 # Env Guard
 
+[Watch the 68-second demo](https://github.com/fairpirate/env-guard/blob/main/demo.mp4) · [See the failed and fixed runs](DEMO.md) · [Download MP4](https://raw.githubusercontent.com/fairpirate/env-guard/main/demo.mp4)
+
 **Can a teammate accidentally commit a local password file after this PR?** Env Guard asks Git before anyone creates the file. Look for `presubmit / env-guard / canaries` on your pull request.
 
 A common mistake is adding `!.env.local` while trying to share an example configuration. A secret scanner has nothing to find yet. Env Guard reports the exception and its line number, even if the file does not exist.
